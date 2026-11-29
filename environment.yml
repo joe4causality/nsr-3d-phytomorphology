@@ -1,0 +1,22 @@
+name: nsr-phyto
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - scipy
+  - pandas
+  - openpyxl
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - statsmodels
+  - pyyaml
+  - jupyterlab
+  - pytest
+  - pip:
+      - open3d==0.19.0
+      - plyfile
+      - -e .
+# Reconstruction additionally needs nerfstudio + COLMAP; see README.

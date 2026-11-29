@@ -1,0 +1,47 @@
+# Pipeline settings used for the 2024 greenhouse cotton-weed study.
+# Paths are relative to `data_root` unless absolute. Override data_root with
+# --data-root or the NSR_DATA_ROOT environment variable.
+
+data_root: data
+
+layout:
+  raw_videos: raw_videos            # <pot>/<session>_<ddmonyy>_<potA>_<potB>.mp4
+  colmap: colmap_processed_data     # <pot>_ns_colmap/<video>_ns_colmap/
+  train: ns_train_3d_models         # <pot>_ns_train/<video>_ns_train/<method>/<timestamp>/
+  eval: ns_eval_3d_models           # <pot>_ns_eval/<method>_eval/<video>.json
+  export: ns_export_3d_pcd          # <pot>_ns_export/nerfacto_pcd/<video>_pcd/
+  render: ns_render_RGB_depth
+
+train:
+  methods: [nerfacto, splatfacto]   # nerfacto is used for trait extraction
+  max_num_iterations: 30000
+
+export:
+  # Oriented bounding boxes in Nerfstudio's normalised scene frame.
+  green_tape:
+    obb_center: [0.0, 0.0, -0.7]
+    obb_rotation: [0.0, 0.0, 0.0]
+    obb_scale: [1.0, 1.0, 0.25]
+    num_points: 1000000
+    prefix: green_tape
+  plants:
+    obb_center: [0.0, 0.0, 0.0]
+    obb_rotation: [0.0, 0.0, 0.0]
+    obb_scale: [2.0, 2.0, 2.0]
+    num_points: 10000000
+    prefix: cropped_plants_pot
+  remove_outliers: true
+  normal_method: open3d
+  save_world_frame: false
+
+scale:
+  real_length_m: 0.91               # green reference tape
+  hsv: {hue_min: 0.22, hue_max: 0.45, sat_min: 0.2, val_min: 0.3}
+
+denoise:
+  nb_neighbors: 20
+  std_ratio: 1.0
+  passes: 2
+
+traits:
+  grid_step_m: 0.001

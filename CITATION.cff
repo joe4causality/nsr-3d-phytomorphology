@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use this software or data, please cite the paper below."
+title: "Neural scene reconstruction and 3D spatial analysis for high-throughput phytomorphology"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/joe4causality/nsr-3d-phytomorphology"
+authors:
+  - family-names: Johnson
+    given-names: Joe
+  - family-names: Gyawali
+    given-names: Purushottam
+  - family-names: Bagavathiannan
+    given-names: Muthukumar
+keywords:
+  - neural radiance fields
+  - 3D Gaussian splatting
+  - plant phenotyping
+  - point cloud
+  - crop-weed competition
+preferred-citation:
+  type: article
+  title: "Neural scene reconstruction and 3D spatial analysis for high-throughput phytomorphology of shoot and root structures in complex mixed-species systems"
+  authors:
+    - family-names: Johnson
+      given-names: Joe
+    - family-names: Gyawali
+      given-names: Purushottam
+    - family-names: Bagavathiannan
+      given-names: Muthukumar
+  journal: "Smart Agricultural Technology"
+  year: 2026
+  start: 102669
+  doi: "10.1016/j.atech.2026.102669"

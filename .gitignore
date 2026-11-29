@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# Large data and model files (hosted on Zenodo / GitHub Releases)
+*.mp4
+*.mov
+*.ckpt
+*.pth
+*.pt
+*.bin
+*.db
+*.las
+*.laz
+*.ply
+!data/sample/*.ply
+outputs/
+runs/
+wandb/
+data/*
+!data/README.md
+!data/sample/
+!data/measurements/
+
+# Generated outputs
+*.png
+*.csv
+!data/measurements/*.csv
+!results/*.csv
+
+# OS / editors
+.DS_Store
+.vscode/
+.idea/

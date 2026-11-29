@@ -1,0 +1,13 @@
+numpy
+scipy
+pandas
+openpyxl
+matplotlib
+seaborn
+scikit-learn
+statsmodels
+pyyaml
+open3d==0.19.0
+plyfile
+pytest
+# For reconstruction (GPU): nerfstudio, COLMAP - see README
