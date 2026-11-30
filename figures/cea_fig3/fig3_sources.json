@@ -1,0 +1,268 @@
+{
+ "camera": {
+  "elevation_deg": 20.0,
+  "azimuth_deg": -60.0
+ },
+ "max_points": 200000,
+ "pot6_stage2": {
+  "scene_dir": "2_29_sept_24/2_29sept24_6_54",
+  "files": {
+   "cotton_leaf_2_29sept24_6_Cloud.ply": 116457,
+   "cotton_stem_2_29sept24_6_Cloud.ply": 11581,
+   "background_2_29sept24_6_54_Cloud.ply": {
+    "total": 5452796,
+    "kept_after_pot_crop": 958187
+   }
+  },
+  "pot_centre_xy": [
+   0.0952,
+   0.5763
+  ],
+  "floor_z": -0.8669,
+  "pot_diameter_m": 0.2572,
+  "n_points_total": 1086225,
+  "n_points_plotted": 200000
+ },
+ "pot6_stage6": {
+  "scene_dir": "6_15_nov_24/6_16nov24_6_54",
+  "files": {
+   "cotton_leaf_6_16nov24_6_Cloud.ply": 1569336,
+   "cotton_seed_6_16nov24_6_Cloud.ply": 77559,
+   "cotton_stem_6_16nov24_6_Cloud.ply": 95201,
+   "background_6_16nov24_6_54_Cloud.ply": {
+    "total": 3898892,
+    "kept_after_pot_crop": 514569
+   }
+  },
+  "pot_centre_xy": [
+   0.6569,
+   0.2368
+  ],
+  "floor_z": -1.2206,
+  "pot_diameter_m": 0.2687,
+  "n_points_total": 2256665,
+  "n_points_plotted": 200000
+ },
+ "pot6_stage9": {
+  "scene_dir": "9_27_dec_24/9_27dec24_6_17",
+  "files": {
+   "cotton_leaf_9_27dec24_6_Cloud.ply": 1273167,
+   "cotton_seed_9_27dec24_6_Cloud.ply": 112863,
+   "cotton_stem_9_27dec24_6_Cloud.ply": 122727,
+   "background_9_27dec24_6_17_Cloud.ply": {
+    "total": 4073366,
+    "kept_after_pot_crop": 651638
+   }
+  },
+  "pot_centre_xy": [
+   0.4151,
+   0.0178
+  ],
+  "floor_z": -1.3278,
+  "pot_diameter_m": 0.2721,
+  "n_points_total": 2160395,
+  "n_points_plotted": 200000
+ },
+ "pot55_stage2": {
+  "scene_dir": "2_29_sept_24/2_29sept24_55_75",
+  "files": {
+   "cotton_leaf_2_29sept24_55_Cloud.ply": 74358,
+   "cotton_stem_2_29sept24_55_Cloud.ply": 6172,
+   "palmer_leaf_2_29sept24_55_Cloud.ply": 1143786,
+   "palmer_stem_2_29sept24_55_Cloud.ply": 50083,
+   "background_2_29sept24_55_75_Cloud.ply": {
+    "total": 5843611,
+    "kept_after_pot_crop": 1082817
+   }
+  },
+  "pot_centre_xy": [
+   -0.0529,
+   0.3926
+  ],
+  "floor_z": -0.8078,
+  "pot_diameter_m": 0.253,
+  "n_points_total": 2357216,
+  "n_points_plotted": 200000
+ },
+ "pot55_stage6": {
+  "scene_dir": "6_15_nov_24/6_15nov24_24_55",
+  "files": {
+   "cotton_leaf_6_15nov24_55_Cloud.ply": 397935,
+   "cotton_stem_6_15nov24_55_Cloud.ply": 23912,
+   "palmer_leaf_6_15nov24_55_Cloud.ply": 1306346,
+   "palmer_seed_6_15nov24_55_Cloud.ply": 79071,
+   "palmer_stem_6_15nov24_55_Cloud.ply": 282763,
+   "background_6_15nov24_24_55_Cloud.ply": {
+    "total": 3307731,
+    "kept_after_pot_crop": 620442
+   }
+  },
+  "pot_centre_xy": [
+   0.494,
+   0.2148
+  ],
+  "floor_z": -1.2067,
+  "pot_diameter_m": 0.2598,
+  "n_points_total": 2710469,
+  "n_points_plotted": 200000
+ },
+ "pot55_stage8": {
+  "scene_dir": "8_13_dec_24/8_13dec24_55_107",
+  "files": {
+   "cotton_leaf_8_13dec24_55_Cloud.ply": 131797,
+   "cotton_seed_8_13dec24_55_Cloud.ply": 8047,
+   "cotton_stem_8_13dec24_55_Cloud.ply": 27062,
+   "palmer_leaf_8_13dec24_55_Cloud.ply": 1462427,
+   "palmer_seed_8_13dec24_55_Cloud.ply": 110257,
+   "palmer_stem_8_13dec24_55_Cloud.ply": 489759,
+   "background_8_13dec24_55_107_Cloud.ply": {
+    "total": 2375611,
+    "kept_after_pot_crop": 146504
+   }
+  },
+  "pot_centre_xy": [
+   -0.5862,
+   0.2117
+  ],
+  "floor_z": -1.1742,
+  "pot_diameter_m": 0.2344,
+  "n_points_total": 2375853,
+  "n_points_plotted": 200000
+ },
+ "pot77_stage2": {
+  "scene_dir": "2_29_sept_24/2_29sept24_77_44",
+  "files": {
+   "byg_leaf_2_29sept24_77_Cloud.ply": 511613,
+   "cotton_leaf_2_29sept24_77_Cloud.ply": 112592,
+   "cotton_stem_2_29sept24_77_Cloud.ply": 8053,
+   "background_2_29sept24_77_44_Cloud.ply": {
+    "total": 5445489,
+    "kept_after_pot_crop": 934715
+   }
+  },
+  "pot_centre_xy": [
+   0.0968,
+   -0.1817
+  ],
+  "floor_z": -0.9018,
+  "pot_diameter_m": 0.253,
+  "n_points_total": 1566973,
+  "n_points_plotted": 200000
+ },
+ "pot77_stage7": {
+  "scene_dir": "7_26_nov_24/7_26nov24_77_81",
+  "files": {
+   "byg_leaf_7_26nov24_77_Cloud.ply": 959069,
+   "byg_seed_7_26nov24_77_Cloud.ply": 20443,
+   "cotton_leaf_7_26nov24_77_Cloud.ply": 600217,
+   "cotton_seed_7_26nov24_77_Cloud.ply": 8270,
+   "cotton_stem_7_26nov24_77_Cloud.ply": 51593,
+   "background_7_26nov24_77_81_Cloud.ply": {
+    "total": 3716137,
+    "kept_after_pot_crop": 498647
+   }
+  },
+  "pot_centre_xy": [
+   0.502,
+   -0.2083
+  ],
+  "floor_z": -1.3166,
+  "pot_diameter_m": 0.2916,
+  "n_points_total": 2138239,
+  "n_points_plotted": 200000
+ },
+ "pot77_stage9": {
+  "scene_dir": "9_27_dec_24/9_27dec24_31_77",
+  "files": {
+   "byg_leaf_9_27dec24_77_Cloud.ply": 581768,
+   "byg_seed_9_27dec24_77_Cloud.ply": 9241,
+   "cotton_leaf_9_27dec24_77_Cloud.ply": 329076,
+   "cotton_seed_9_27dec24_77_Cloud.ply": 21312,
+   "cotton_stem_9_27dec24_77_Cloud.ply": 42784,
+   "background_9_27dec24_31_77_Cloud.ply": {
+    "total": 4419696,
+    "kept_after_pot_crop": 286825
+   }
+  },
+  "pot_centre_xy": [
+   -0.7318,
+   0.1017
+  ],
+  "floor_z": -1.2924,
+  "pot_diameter_m": 0.2614,
+  "n_points_total": 1271006,
+  "n_points_plotted": 200000
+ },
+ "pot96_stage2": {
+  "scene_dir": "2_29_sept_24/2_29sept24_52_96",
+  "files": {
+   "byg_leaf_2_29sept24_96_Cloud.ply": 129965,
+   "cotton_leaf_2_29sept24_96_Cloud.ply": 106499,
+   "cotton_stem_2_29sept24_96_Cloud.ply": 12080,
+   "palmer_leaf_2_29sept24_96_Cloud.ply": 1251866,
+   "palmer_stem_2_29sept24_96_Cloud.ply": 100454,
+   "background_2_29sept24_52_96_Cloud.ply": {
+    "total": 4721837,
+    "kept_after_pot_crop": 933352
+   }
+  },
+  "pot_centre_xy": [
+   0.1847,
+   0.0662
+  ],
+  "floor_z": -0.9839,
+  "pot_diameter_m": 0.2684,
+  "n_points_total": 2534216,
+  "n_points_plotted": 200000
+ },
+ "pot96_stage6": {
+  "scene_dir": "6_15_nov_24/6_16nov24_96",
+  "files": {
+   "byg_leaf_6_16nov24_96_Cloud.ply": 1692832,
+   "byg_seed_6_16nov24_96_Cloud.ply": 74407,
+   "cotton_leaf_6_16nov24_96_Cloud.ply": 635849,
+   "cotton_seed_6_16nov24_96_Cloud.ply": 3804,
+   "cotton_stem_6_16nov24_96_Cloud.ply": 44627,
+   "palmer_leaf_6_16nov24_96_Cloud.ply": 1641024,
+   "palmer_seed_6_16nov24_96_Cloud.ply": 480433,
+   "palmer_stem_6_16nov24_96_Cloud.ply": 722070,
+   "background_6_16nov24_96_Cloud.ply": {
+    "total": 2717841,
+    "kept_after_pot_crop": 1246518
+   }
+  },
+  "pot_centre_xy": [
+   0.2204,
+   0.1703
+  ],
+  "floor_z": -1.2816,
+  "pot_diameter_m": 0.2623,
+  "n_points_total": 6541564,
+  "n_points_plotted": 200000
+ },
+ "pot96_stage9": {
+  "scene_dir": "9_27_dec_24/9_27dec24_36_96",
+  "files": {
+   "byg_leaf_9_27dec24_96_Cloud.ply": 922184,
+   "byg_seed_9_27dec24_96_Cloud.ply": 16739,
+   "cotton_leaf_9_27dec24_96_Cloud.ply": 234936,
+   "cotton_seed_9_27dec24_96_Cloud.ply": 15176,
+   "cotton_stem_9_27dec24_96_Cloud.ply": 38486,
+   "palmer_leaf_9_27dec24_96_Cloud.ply": 368539,
+   "palmer_seed_9_27dec24_96_Cloud.ply": 139160,
+   "palmer_stem_9_27dec24_96_Cloud.ply": 498156,
+   "background_9_27dec24_36_96_Cloud.ply": {
+    "total": 4066412,
+    "kept_after_pot_crop": 786649
+   }
+  },
+  "pot_centre_xy": [
+   -0.1086,
+   0.1659
+  ],
+  "floor_z": -0.9689,
+  "pot_diameter_m": 0.261,
+  "n_points_total": 3020025,
+  "n_points_plotted": 200000
+ }
+}
