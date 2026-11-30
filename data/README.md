@@ -12,10 +12,16 @@
 ## Full dataset (not in git)
 
 The complete 2024 greenhouse dataset is about 500 GB. It holds smartphone videos, COLMAP outputs,
-Nerfstudio checkpoints and evaluations, and raw, cropped and rescaled point clouds. It will be
+Nerfstudio checkpoints and evaluations, and raw, cropped and rescaled point clouds. Two parts are
 published on Zenodo under CC BY 4.0:
 
-> **DOI: _to be added_**
+> **Training point clouds** (`SAT_train_<class>.zip`; 422 per-class clouds for background, barnyardgrass,
+> cotton and Palmer amaranth): [doi:10.5281/zenodo.24642758](https://doi.org/10.5281/zenodo.24642758)
+>
+> **Smartphone videos** (canopy videos by imaging stage 1–10, plus post-harvest washed dry-root videos): [doi:10.5281/zenodo.24663699](https://doi.org/10.5281/zenodo.24663699)
+
+The COLMAP outputs, Nerfstudio models and intermediate point clouds are not on Zenodo. Regenerate
+them from the videos with `scripts/run_pipeline.py`.
 
 Expected layout (`--data-root` in `scripts/run_pipeline.py`):
 
